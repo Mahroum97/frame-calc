@@ -1,7 +1,7 @@
 /* Service worker — responsive web build of חישוב סטטי.
    Navigations: network-first (newest build when online, cache when offline).
    Everything else: cache-first. */
-const CACHE = 'frame-static-web-22010e8f7eb7';
+const CACHE = 'frame-static-web-63e7c8bc5ef3';
 const ASSETS = [
   './',
   './index.html',
